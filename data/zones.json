@@ -1,0 +1,102 @@
+{
+  "version": 1,
+  "note": "深度区定义：品质权重是千分比；priceMultiplier 是卖价倍率；rod 是该区所需鱼竿。",
+  "zones": [
+    {
+      "id": "shallow",
+      "name": "浅海",
+      "depth": "0-50m",
+      "rod": "wood",
+      "priceMultiplier": 1,
+      "nextRod": "iron",
+      "chestPrice": 113,
+      "chestRarityWeights": {
+        "rare": 80,
+        "legendary": 20
+      },
+      "chestEV": 285,
+      "chestMedian": 115,
+      "chestLosePct": 48.2
+    },
+    {
+      "id": "mid",
+      "name": "中段",
+      "depth": "50-120m",
+      "rod": "iron",
+      "priceMultiplier": 1.8,
+      "nextRod": "gold",
+      "chestPrice": 202,
+      "chestRarityWeights": {
+        "rare": 78,
+        "legendary": 22
+      },
+      "chestEV": 538,
+      "chestMedian": 199,
+      "chestLosePct": 51.3
+    },
+    {
+      "id": "deep",
+      "name": "深海",
+      "depth": "120-250m",
+      "rod": "gold",
+      "priceMultiplier": 3.5,
+      "nextRod": "diamond",
+      "chestPrice": 408,
+      "chestRarityWeights": {
+        "rare": 74,
+        "legendary": 26
+      },
+      "chestEV": 1180,
+      "chestMedian": 388,
+      "chestLosePct": 54.6
+    },
+    {
+      "id": "abyss",
+      "name": "高级深海",
+      "depth": "250-400m",
+      "rod": "diamond",
+      "priceMultiplier": 7,
+      "nextRod": null,
+      "chestPrice": 859,
+      "chestRarityWeights": {
+        "rare": 70,
+        "legendary": 30
+      },
+      "chestEV": 2533,
+      "chestMedian": 789,
+      "chestLosePct": 57
+    },
+    {
+      "id": "glacier",
+      "name": "冰川",
+      "depth": "400-550m",
+      "rod": "obsidian",
+      "priceMultiplier": 14,
+      "nextRod": "netherite",
+      "chestPrice": 1200,
+      "chestRarityWeights": {
+        "rare": 72,
+        "legendary": 28
+      },
+      "chestEV": 4509,
+      "chestMedian": 1497,
+      "chestLosePct": 27.5
+    },
+    {
+      "id": "ancient",
+      "name": "远古海沟",
+      "depth": "550m+",
+      "rod": "netherite",
+      "priceMultiplier": 21,
+      "nextRod": null,
+      "chestPrice": 1885,
+      "chestRarityWeights": {
+        "rare": 65,
+        "legendary": 35
+      },
+      "chestEV": 8079,
+      "chestMedian": 2412,
+      "chestLosePct": 28.3
+    }
+  ]
+}
