@@ -1,0 +1,1671 @@
+{
+  "version": "2.0",
+  "note": "species: zone 所属区域；rarity 决定同区内被抽中的权重（common 4 / uncommon 2.5 / rare 1.2 / legendary 0.25）；special=true 的鱼不进主线图鉴，只进特殊图鉴；night=true 只在 19:00-06:00 出现。 2026-10-31：按《潜水员戴夫》图鉴补齐各深度缺失鱼种，稀有度按图鉴生命值档位映射。",
+  "species": [
+    {
+      "id": "sardine",
+      "name": "沙丁鱼",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "clownfish",
+      "name": "小丑鱼",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "bluetang",
+      "name": "蓝吊鱼",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "parrotfish",
+      "name": "鹦嘴鱼",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "puffer",
+      "name": "河豚",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "helmetparrot",
+      "name": "战盔鹦嘴鱼",
+      "zone": "shallow",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "seahorse",
+      "name": "海马",
+      "zone": "shallow",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "moonray",
+      "name": "月影鳐",
+      "zone": "shallow",
+      "rarity": "legendary",
+      "special": false
+    },
+    {
+      "id": "spotted_eel",
+      "name": "斑状电鳝",
+      "zone": "shallow",
+      "rarity": "rare",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "mackerel",
+      "name": "鲭鱼",
+      "zone": "mid",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "horse_mack",
+      "name": "竹荚鱼",
+      "zone": "mid",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "moray",
+      "name": "海鳗",
+      "zone": "mid",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "mahi",
+      "name": "鲯鳅",
+      "zone": "mid",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "triggerfish",
+      "name": "银泰坦扳机鱼",
+      "zone": "mid",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "magicjelly",
+      "name": "魔法水母",
+      "zone": "mid",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "bluefin",
+      "name": "蓝鳍金枪鱼",
+      "zone": "mid",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "kingbream",
+      "name": "金鳞王鲷",
+      "zone": "mid",
+      "rarity": "legendary",
+      "special": false
+    },
+    {
+      "id": "lanternfish",
+      "name": "灯笼鱼",
+      "zone": "deep",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "anglerfish",
+      "name": "鮟鱇",
+      "zone": "deep",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dragonfish",
+      "name": "深海龙鱼",
+      "zone": "deep",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "oarfish",
+      "name": "皇带鱼",
+      "zone": "deep",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "megamouth",
+      "name": "巨口鲨",
+      "zone": "deep",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "ghostsquid",
+      "name": "幽灵毒鱿鱼",
+      "zone": "deep",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "prismfin",
+      "name": "棱镜帆鳍鲂",
+      "zone": "deep",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "giantsquid",
+      "name": "大王乌贼",
+      "zone": "deep",
+      "rarity": "legendary",
+      "special": false
+    },
+    {
+      "id": "goblinshark",
+      "name": "哥布林鲨",
+      "zone": "deep",
+      "rarity": "rare",
+      "special": true,
+      "condition": "bossLess"
+    },
+    {
+      "id": "whaleshark",
+      "name": "鲸鲨",
+      "zone": "abyss",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "hammerhead",
+      "name": "双髻鲨",
+      "zone": "abyss",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "greatwhite",
+      "name": "大白鲨",
+      "zone": "abyss",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "giantoctopus",
+      "name": "巨型章鱼",
+      "zone": "abyss",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "mantisshrimp",
+      "name": "螳螂虾",
+      "zone": "abyss",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "colossalsquid",
+      "name": "大王酸浆鱿",
+      "zone": "abyss",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "oarking",
+      "name": "皇带鱼王",
+      "zone": "abyss",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "leviathan",
+      "name": "深海利维坦",
+      "zone": "abyss",
+      "rarity": "legendary",
+      "special": false
+    },
+    {
+      "id": "trilobite",
+      "name": "三叶虫",
+      "zone": "ancient",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "ammonite",
+      "name": "菊石",
+      "zone": "ancient",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "coelacanth",
+      "name": "腔棘鱼",
+      "zone": "ancient",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "anomalocaris",
+      "name": "奇虾",
+      "zone": "ancient",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "eurypterid",
+      "name": "板足鲎",
+      "zone": "ancient",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dunkleosteus",
+      "name": "邓氏鱼",
+      "zone": "ancient",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "plesiosaur",
+      "name": "蛇颈龙",
+      "zone": "ancient",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "megalodon",
+      "name": "巨齿鲨",
+      "zone": "ancient",
+      "rarity": "legendary",
+      "special": false
+    },
+    {
+      "id": "glacier_flounder",
+      "name": "冰晶鲽",
+      "zone": "glacier",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "snow_crab",
+      "name": "雪蟹",
+      "zone": "glacier",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "polar_cod",
+      "name": "极地鳕",
+      "zone": "glacier",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "frost_ray",
+      "name": "寒冰鳐",
+      "zone": "glacier",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "frost_octopus",
+      "name": "冰霜章鱼",
+      "zone": "glacier",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "ice_jelly",
+      "name": "冰晶水母",
+      "zone": "glacier",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "aurora_salmon",
+      "name": "极光鲑",
+      "zone": "glacier",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "frost_whale",
+      "name": "冰霜巨鲸",
+      "zone": "glacier",
+      "rarity": "legendary",
+      "special": false
+    },
+    {
+      "id": "piranha",
+      "name": "食人鱼",
+      "zone": "shallow",
+      "season": "jungle",
+      "rarity": "uncommon",
+      "night": true,
+      "dlc": true
+    },
+    {
+      "id": "junglecat",
+      "name": "丛林鲶鱼",
+      "zone": "mid",
+      "season": "jungle",
+      "rarity": "uncommon",
+      "night": true,
+      "dlc": true
+    },
+    {
+      "id": "glowfrogfish",
+      "name": "荧光蛙鱼",
+      "zone": "mid",
+      "season": "jungle",
+      "rarity": "rare",
+      "night": true,
+      "dlc": true
+    },
+    {
+      "id": "anaconda",
+      "name": "森蚺",
+      "zone": "deep",
+      "season": "jungle",
+      "rarity": "rare",
+      "night": true,
+      "dlc": true
+    },
+    {
+      "id": "iceray",
+      "name": "冰鳐",
+      "zone": "deep",
+      "season": "ice",
+      "night": true,
+      "rarity": "rare",
+      "dlc": true
+    },
+    {
+      "id": "lavaturtle",
+      "name": "熔岩龟",
+      "zone": "deep",
+      "season": "ice",
+      "night": true,
+      "rarity": "rare",
+      "dlc": true
+    },
+    {
+      "id": "manyeyes",
+      "name": "多眼鲭鱼",
+      "zone": "shallow",
+      "season": "dredge",
+      "rarity": "uncommon",
+      "night": true,
+      "dlc": true
+    },
+    {
+      "id": "whispereel",
+      "name": "低语鳗",
+      "zone": "mid",
+      "season": "dredge",
+      "rarity": "uncommon",
+      "night": true,
+      "dlc": true
+    },
+    {
+      "id": "ghostjelly",
+      "name": "幽光水母",
+      "zone": "deep",
+      "season": "dredge",
+      "rarity": "legendary",
+      "night": true,
+      "dlc": true
+    },
+    {
+      "id": "dragonkoi",
+      "name": "龙纹锦鲤",
+      "zone": "shallow",
+      "season": "yakuza",
+      "rarity": "legendary",
+      "night": true,
+      "dlc": true
+    },
+    {
+      "id": "ichiban_tai",
+      "name": "一番鲷鱼烧",
+      "zone": "shallow",
+      "season": "yakuza",
+      "rarity": "rare",
+      "night": true,
+      "dlc": true
+    },
+    {
+      "id": "dave_2",
+      "name": "九带鮨",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_3",
+      "name": "透明红天竺鲷",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_4",
+      "name": "丝鳍拟花鮨",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_5",
+      "name": "多鳞霞蝶鱼",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_6",
+      "name": "黄高鳍刺尾鲷",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_7",
+      "name": "叉牙鲷",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_8",
+      "name": "圆眼燕鱼",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_10",
+      "name": "杂斑盔鱼",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_11",
+      "name": "斜带吻棘鲀",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_12",
+      "name": "斐氏鲳鲹",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_29",
+      "name": "火焰神仙鱼",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_13",
+      "name": "黄蓝背乌尾鮗",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_14",
+      "name": "孔雀锦鱼",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_15",
+      "name": "尖翅燕鱼",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_18",
+      "name": "黑鲷",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_25",
+      "name": "狮子鱼",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_16",
+      "name": "地中海鹦哥鱼",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_36",
+      "name": "紫海胆",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_40",
+      "name": "马粪海胆",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_17",
+      "name": "红牙鳞鲀",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_34",
+      "name": "白虾",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_1004",
+      "name": "卡车寄居蟹",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_31",
+      "name": "皇帝神仙鱼",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_502",
+      "name": "长刺真鳂",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_35",
+      "name": "线纹鳗鲶",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_26",
+      "name": "褐拟鳞鲀",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_501",
+      "name": "辐纹蓑鲉",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_20",
+      "name": "桶水母",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_21",
+      "name": "蛋黄水母",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_23",
+      "name": "星斑叉鼻鲀",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_503",
+      "name": "六斑二齿鲀",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_30",
+      "name": "瘤鲷",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_19",
+      "name": "隆头鹦哥鱼",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_22",
+      "name": "灰三齿鲨",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_1006",
+      "name": "虾蛄",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_32",
+      "name": "赤𫚉",
+      "zone": "shallow",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_504",
+      "name": "箱型水母",
+      "zone": "shallow",
+      "rarity": "rare",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_28",
+      "name": "黄鳍鲔鱼",
+      "zone": "shallow",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_33",
+      "name": "电鲼",
+      "zone": "shallow",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_506",
+      "name": "乌翅真鲨",
+      "zone": "shallow",
+      "rarity": "rare",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_27",
+      "name": "黑鲔鱼",
+      "zone": "shallow",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_38",
+      "name": "条纹四鳍旗鱼",
+      "zone": "shallow",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_507",
+      "name": "短尾真鲨",
+      "zone": "shallow",
+      "rarity": "rare",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_39",
+      "name": "长尾鲨",
+      "zone": "shallow",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_37",
+      "name": "尖吻鲭鲨",
+      "zone": "shallow",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_508",
+      "name": "豹纹鲨",
+      "zone": "shallow",
+      "rarity": "legendary",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_1007",
+      "name": "大白鲨克劳斯",
+      "zone": "shallow",
+      "rarity": "legendary",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_509",
+      "name": "白虎虾",
+      "zone": "mid",
+      "rarity": "common",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_101",
+      "name": "斯氏似弱棘鱼",
+      "zone": "mid",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_102",
+      "name": "大斑躄鱼",
+      "zone": "mid",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_103",
+      "name": "纹首鮨",
+      "zone": "mid",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_104",
+      "name": "脂眼鲹",
+      "zone": "mid",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_105",
+      "name": "红鲻鱼",
+      "zone": "mid",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_107",
+      "name": "波伦氏九刺鮨",
+      "zone": "mid",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_112",
+      "name": "黄带拟鲹",
+      "zone": "mid",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_113",
+      "name": "花枝",
+      "zone": "mid",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_108",
+      "name": "六带鲹",
+      "zone": "mid",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_119",
+      "name": "巴拉金梭鱼",
+      "zone": "mid",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_511",
+      "name": "长枪乌贼",
+      "zone": "mid",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_117",
+      "name": "白斑水母",
+      "zone": "mid",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_109",
+      "name": "花斑刺鳃鮨",
+      "zone": "mid",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_110",
+      "name": "灰鳞鲀",
+      "zone": "mid",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_111",
+      "name": "大西洋鲣鱼",
+      "zone": "mid",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_510",
+      "name": "黑鳍金梭鱼",
+      "zone": "mid",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_513",
+      "name": "毒拟鲉",
+      "zone": "mid",
+      "rarity": "rare",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_114",
+      "name": "乌鳍石斑鱼",
+      "zone": "mid",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_120",
+      "name": "康氏马加䲠",
+      "zone": "mid",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_121",
+      "name": "锯鲨",
+      "zone": "mid",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_116",
+      "name": "浪人鲹",
+      "zone": "mid",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_118",
+      "name": "鼬鲨",
+      "zone": "mid",
+      "rarity": "legendary",
+      "special": false
+    },
+    {
+      "id": "dave_512",
+      "name": "美洲大赤鱿",
+      "zone": "mid",
+      "rarity": "legendary",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_1012",
+      "name": "卢斯卡",
+      "zone": "mid",
+      "rarity": "legendary",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dave_210",
+      "name": "海天使",
+      "zone": "deep",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_215",
+      "name": "栉水母",
+      "zone": "deep",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_216",
+      "name": "血腹水母",
+      "zone": "deep",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_204",
+      "name": "青瞻星鱼",
+      "zone": "deep",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_201",
+      "name": "鹦鹉螺",
+      "zone": "deep",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_202",
+      "name": "狼牙鲷",
+      "zone": "deep",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_209",
+      "name": "雪茄达摩鲨",
+      "zone": "deep",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_211",
+      "name": "单棘躄鱼",
+      "zone": "deep",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_212",
+      "name": "细鳍短吻狮子鱼",
+      "zone": "deep",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_213",
+      "name": "帆鳍鲂",
+      "zone": "deep",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_214",
+      "name": "三齿鲀",
+      "zone": "deep",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_207",
+      "name": "甘氏巨螯蟹",
+      "zone": "deep",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_217",
+      "name": "十指金眼鲷",
+      "zone": "deep",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_206",
+      "name": "长吻银鲛",
+      "zone": "deep",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_203",
+      "name": "皱鳃鲨",
+      "zone": "deep",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_1003",
+      "name": "巨大狼鳗",
+      "zone": "deep",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_1005",
+      "name": "欧氏尖吻鲨",
+      "zone": "deep",
+      "rarity": "legendary",
+      "special": false
+    },
+    {
+      "id": "dave_1002",
+      "name": "海天使女王",
+      "zone": "deep",
+      "rarity": "legendary",
+      "special": false
+    },
+    {
+      "id": "dave_314",
+      "name": "毛鳞鱼",
+      "zone": "glacier",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_308",
+      "name": "南极狮子鱼",
+      "zone": "glacier",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_303",
+      "name": "太平洋桶眼鱼",
+      "zone": "glacier",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_311",
+      "name": "北极绵鳚",
+      "zone": "glacier",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_301",
+      "name": "孔雀鱿鱼",
+      "zone": "glacier",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_302",
+      "name": "小飞象章鱼",
+      "zone": "glacier",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_313",
+      "name": "冰鱼",
+      "zone": "glacier",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_316",
+      "name": "黑线鳕",
+      "zone": "glacier",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_320",
+      "name": "圆鳍鱼",
+      "zone": "glacier",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_318",
+      "name": "北极巨尾鱼",
+      "zone": "glacier",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_319",
+      "name": "阿拉斯加鳕鱼",
+      "zone": "glacier",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_305",
+      "name": "吸血鱿鱼",
+      "zone": "glacier",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_321",
+      "name": "朝天鼻棘鳗",
+      "zone": "glacier",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_306",
+      "name": "吞鳗",
+      "zone": "glacier",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_322",
+      "name": "金色帝王蟹",
+      "zone": "glacier",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_304",
+      "name": "软隐棘杜父鱼",
+      "zone": "glacier",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_309",
+      "name": "南极章鱼",
+      "zone": "glacier",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_317",
+      "name": "棘背钝头鳐",
+      "zone": "glacier",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_315",
+      "name": "一角鲸",
+      "zone": "glacier",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_312",
+      "name": "鼠鲨",
+      "zone": "glacier",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_310",
+      "name": "格陵兰鲨",
+      "zone": "glacier",
+      "rarity": "legendary",
+      "special": false
+    },
+    {
+      "id": "dave_1008",
+      "name": "冥河水母",
+      "zone": "glacier",
+      "rarity": "legendary",
+      "special": false
+    },
+    {
+      "id": "dave_1009",
+      "name": "旋齿鲨",
+      "zone": "glacier",
+      "rarity": "legendary",
+      "special": false
+    },
+    {
+      "id": "dave_401",
+      "name": "瓦普塔虾",
+      "zone": "ancient",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_402",
+      "name": "皮卡虫",
+      "zone": "ancient",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_403",
+      "name": "蒙大拿异鳍鱼",
+      "zone": "ancient",
+      "rarity": "common",
+      "special": false
+    },
+    {
+      "id": "dave_404",
+      "name": "箐门齿鱼",
+      "zone": "ancient",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_405",
+      "name": "镰鳍鲨",
+      "zone": "ancient",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_408",
+      "name": "巨型羽翅鲎",
+      "zone": "ancient",
+      "rarity": "uncommon",
+      "special": false
+    },
+    {
+      "id": "dave_406",
+      "name": "镰甲鱼",
+      "zone": "ancient",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_409",
+      "name": "异刺鲨",
+      "zone": "ancient",
+      "rarity": "rare",
+      "special": false
+    },
+    {
+      "id": "dave_1011",
+      "name": "巨奇虾",
+      "zone": "ancient",
+      "rarity": "legendary",
+      "special": false
+    },
+    {
+      "id": "dredge_01",
+      "name": "尖牙鳕鱼",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_02",
+      "name": "三头鳕鱼",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_03",
+      "name": "怪诞鲭鱼",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_04",
+      "name": "长牙石斑鱼",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_05",
+      "name": "电流石斑鱼",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_06",
+      "name": "刺鳗",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_07",
+      "name": "宿主鳗",
+      "zone": "shallow",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_08",
+      "name": "血肤鲨",
+      "zone": "shallow",
+      "rarity": "legendary",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_09",
+      "name": "土色旗鱼",
+      "zone": "shallow",
+      "rarity": "rare",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_10",
+      "name": "裸脑蟹",
+      "zone": "shallow",
+      "rarity": "common",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_11",
+      "name": "恶毒巨螯蟹",
+      "zone": "shallow",
+      "rarity": "rare",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_12",
+      "name": "搜查鲈鱼",
+      "zone": "mid",
+      "rarity": "common",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_13",
+      "name": "巨齿鲈鱼",
+      "zone": "mid",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_14",
+      "name": "破碎多锯鲷",
+      "zone": "mid",
+      "rarity": "rare",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_15",
+      "name": "骨质多锯鲷",
+      "zone": "mid",
+      "rarity": "rare",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_16",
+      "name": "胶状小口鲉",
+      "zone": "mid",
+      "rarity": "common",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_17",
+      "name": "寄居小口鲉",
+      "zone": "mid",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_18",
+      "name": "发芽鳗",
+      "zone": "mid",
+      "rarity": "rare",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_19",
+      "name": "透明鲟鱼",
+      "zone": "mid",
+      "rarity": "legendary",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_20",
+      "name": "萎缩蝠鲼",
+      "zone": "mid",
+      "rarity": "rare",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_21",
+      "name": "碎壳蟹",
+      "zone": "mid",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_22",
+      "name": "皮质修饰蟹",
+      "zone": "mid",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_23",
+      "name": "海月水母",
+      "zone": "deep",
+      "rarity": "common",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_24",
+      "name": "幻日水母",
+      "zone": "deep",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_25",
+      "name": "发光鱿",
+      "zone": "deep",
+      "rarity": "common",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_26",
+      "name": "撕咬狮子鱼",
+      "zone": "deep",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_27",
+      "name": "濒亡柔骨鱼",
+      "zone": "deep",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_28",
+      "name": "残暴鮟鱇鱼",
+      "zone": "deep",
+      "rarity": "rare",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_29",
+      "name": "野蛮梭子鱼",
+      "zone": "deep",
+      "rarity": "rare",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_30",
+      "name": "六角梭子鱼",
+      "zone": "deep",
+      "rarity": "rare",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_31",
+      "name": "凝视鲨",
+      "zone": "deep",
+      "rarity": "legendary",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_32",
+      "name": "蛮横龙虾",
+      "zone": "deep",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    },
+    {
+      "id": "dredge_33",
+      "name": "触手缠缚蟹",
+      "zone": "deep",
+      "rarity": "uncommon",
+      "special": false,
+      "night": true
+    }
+  ],
+  "bosses": [
+    {
+      "id": "boss_squid",
+      "name": "大王鱿鱼",
+      "zone": "abyss",
+      "material": "深渊之鳞",
+      "materialPrice": 2000,
+      "hp": 160,
+      "counterMin": 1,
+      "counterMax": 2,
+      "mechanic": "tangle",
+      "tangleDamageMult": 0.4,
+      "tangleCounterPenalty": 2,
+      "tangleBreakBonus": 20
+    },
+    {
+      "id": "boss_goblin",
+      "name": "哥布林鲨王",
+      "zone": "abyss",
+      "material": "哥布林牙",
+      "materialPrice": 3500,
+      "hp": 180,
+      "counterMin": 1,
+      "counterMax": 3,
+      "mechanic": "enrage",
+      "enrageThreshold": 0.5,
+      "enrageCounterBonus": 2,
+      "slowActionDamageMult": 0.6
+    },
+    {
+      "id": "boss_dragon",
+      "name": "深海巨龙",
+      "zone": "abyss",
+      "material": "龙鳞碎片",
+      "materialPrice": 5000,
+      "hp": 240,
+      "counterMin": 2,
+      "counterMax": 3,
+      "mechanic": "armored",
+      "armoredRound": 3,
+      "armorDamageMult": 0.5,
+      "armorCounterBonus": 2
+    },
+    {
+      "id": "boss_leviathan",
+      "name": "远古深渊利维坦",
+      "zone": "ancient",
+      "material": "利维坦之心",
+      "materialPrice": 20000,
+      "hp": 420,
+      "counterMin": 2,
+      "counterMax": 3,
+      "rounds": 4,
+      "mechanic": "leviathan",
+      "regenPerRound": 15,
+      "counterEscalation": 1,
+      "leviathanArmorMult": 0.5,
+      "finalBoss": true
+    }
+  ],
+  "dlc": [],
+  "escape": {
+    "note": "稀有鱼挣脱与爆竿概率",
+    "legendary": 0.12,
+    "special": 0.15,
+    "boss": 0.25,
+    "dlc": 0.18,
+    "rodBreak": 0.25,
+    "luckReductionPerPoint": 0.0015,
+    "minChance": 0.03
+  },
+  "bossFight": {
+    "note": "BOSS 战配置：高级深海/远古钓到传说鱼时概率触发，3 回合文字搏斗",
+    "triggerChance": 0.1,
+    "pity": 40,
+    "rounds": 3,
+    "timeoutMs": 300000,
+    "dailyLimitPerBoss": 1,
+    "counterMultiplier": 2
+  }
+}
