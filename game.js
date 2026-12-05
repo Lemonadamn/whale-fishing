@@ -44,6 +44,7 @@ function freshState() {
     autoReel: false,
     bossDaily: { date: '', counts: {} },
     leviathanDefeated: false,
+    history: [],
     player: '渔夫',
   };
 }
@@ -61,6 +62,7 @@ function load() {
     S.codex = Object.assign(freshState().codex, o.codex || {});
     S.pity = Object.assign({ legendary: 0, boss: 0 }, o.pity || {});
     S.stats = Object.assign({ casts: 0, catches: 0, earned: 0, best: 0 }, o.stats || {});
+    if (!Array.isArray(S.history)) S.history = [];
   } catch (e) { console.warn('存档损坏', e); }
 }
 
@@ -344,12 +346,21 @@ function resolveCast(hit) {
   finishOutcome(out);
 }
 
+function pushRecord(rec) {
+  S.history.unshift(Object.assign({ t: Date.now() }, rec));
+  if (S.history.length > 20) S.history.length = 20;
+}
+function timeLabel(ts) {
+  const d = new Date(ts + 8 * 3600e3);
+  return d.toISOString().slice(11, 16);
+}
 function finishOutcome(out) {
   const zone = out.zone, w = out.w;
 
   if (out.type === 'rod') {
     const rd = out.rodDrop;
     S.warehouse.push({ rodId: rd.rodId, dur: rd.dur, durMax: rd.durMax });
+    pushRecord({ kind: 'rod', name: rd.name, sub: rd.dur + '/' + rd.durMax, price: 0, rarity: 'common' });
     applyDurability(w, false);
     showSimple(rd.name, `钓上一根【${rd.name}】<br>耐久 ${rd.dur}/${rd.durMax} · 已放进仓库`, '好');
     updateHud(); save(); return;
@@ -403,6 +414,7 @@ function finishOutcome(out) {
     codexText = `重复捕获 +${fmt(bonus)} ₽`;
   }
   S.seen[sp.id] = { n: (S.seen[sp.id]?.n || 0) + 1, maxW: Math.max(S.seen[sp.id]?.maxW || 0, r.weight) };
+  pushRecord({ kind: 'fish', name: sp.name, rarity, weight: r.weight, price: r.price, zone: zone.id });
 
   applyDurability(w, false);
   consumeBait();
@@ -473,6 +485,7 @@ function openChest(c) {
   S.stats.catches++; S.stats.earned += r.price;
   const isNew = codexAdd(sp, zone.id);
   if (isNew) S.coins += r.baseSell;
+  pushRecord({ kind: 'chest', name: sp.name, rarity, weight: r.weight, price: r.price, zone: zone.id });
   dialog(`${c.name} · 开`,
     `<b style="color:${rarityColor(rarity)}">${RMAP_R[rarity].name} · ${sp.name}</b><br>` +
     `${r.weight} 斤 · ${affixes.map(a => a.name).join(' / ') || '无词条'}<br>` +
@@ -553,6 +566,7 @@ function bossAction(act) {
       price = Math.round(price * pm) + ex;
     }
     S.coins += price; S.stats.earned += price;
+    pushRecord({ kind: 'boss', name: boss.name, rarity: 'legendary', weight: 0, price });
     if (boss.finalBoss) { S.leviathanDefeated = true; }
     else if (!S.bossesKilled.includes(boss.id)) S.bossesKilled.push(boss.id);
     appendBossLog(`<b style="color:#ffd98a">击杀 ${boss.name}！</b>素材 ${boss.material} ×1 → +${fmt(price)} ₽`);
@@ -617,6 +631,7 @@ function eliteAct(act) {
     const { sp, rarity, r, zone, affixes, chest } = f.reward;
     S.coins += r.price; S.stats.earned += r.price; S.stats.catches++;
     if (codexAdd(sp, zone.id)) S.coins += r.baseSell;
+    pushRecord({ kind: 'elite', name: sp.name, rarity, weight: r.weight, price: r.price, zone: zone.id });
     eliteActive = null;
     dialog('击杀深海利维坦', `造成 ${dmg} 伤害，它沉下去了。<br>${RMAP_R[rarity].name} · ${sp.name} ${r.weight} 斤 → +${fmt(r.price)} ₽`, [{ t: '收下', act: closeDialog }]);
     updateHud(); save(); return;
@@ -965,6 +980,28 @@ function renderShop() {
 function renderBag() {
   let html = `<div class="sec-title">当前装备</div>
     <div class="row"><div><div class="t">${durabilityText()}</div><div class="s">${currentZone().name} ${currentZone().depth} · 拉断线 ${rodDangerAt()}</div></div></div>`;
+
+  // 最近记录
+  html += `<div class="sec-title">最近记录 <small style="color:#8aa2b8">最多 20 条</small></div>`;
+  if (!S.history.length) {
+    html += `<div class="row"><div class="s">还没有记录，先去抛一杆。</div></div>`;
+  } else {
+    html += '<div class="hist">';
+    for (const h of S.history) {
+      const color = h.kind === 'escape' ? '#8aa2b8' : rarityColor(h.rarity || 'common');
+      const tag = h.kind === 'boss' ? 'BOSS' : h.kind === 'elite' ? '精英' : h.kind === 'chest' ? '宝箱'
+        : h.kind === 'rod' ? '鱼竿' : h.kind === 'escape' ? '跑了' : '';
+      const wText = h.weight && h.weight.toFixed ? h.weight.toFixed(1) + ' 斤' : '';
+      html += `<div class="hist-row">
+        <span class="hist-time">${timeLabel(h.t)}</span>
+        <span class="hist-tag">${tag}</span>
+        <span class="hist-dot" style="background:${color}"></span>
+        <span class="hist-name">${h.name} <small>${wText}</small></span>
+        <span class="hist-price">${h.price ? '+' + fmt(h.price) : (h.sub || '')}</span>
+      </div>`;
+    }
+    html += '</div>';
+  }
 
   const wh = S.warehouse;
   html += `<div class="sec-title">鱼竿仓库 ${wh.length}</div>`;
