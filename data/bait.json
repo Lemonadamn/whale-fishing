@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "note": "消耗型鱼饵：提高本次抛竿稀有度权重；deepBonus 仅在深海及以上海域生效。",
+  "baits": [
+    {
+      "id": "normal",
+      "name": "普通饵",
+      "price": 500,
+      "rareMult": 1.3,
+      "legendaryMult": 1.05,
+      "deepBonus": 1,
+      "desc": "稀有 ×1.30 · 传说 ×1.05"
+    },
+    {
+      "id": "deep",
+      "name": "深海饵",
+      "price": 2000,
+      "rareMult": 2.15,
+      "legendaryMult": 1.9,
+      "deepBonus": 1.15,
+      "desc": "稀有 ×2.15 · 传说 ×1.90；深海及以上再 ×1.15"
+    },
+    {
+      "id": "legend",
+      "name": "传说饵",
+      "price": 10000,
+      "rareMult": 3,
+      "legendaryMult": 4.8,
+      "deepBonus": 1,
+      "desc": "稀有 ×3.00 · 传说 ×4.80"
+    }
+  ]
+}
