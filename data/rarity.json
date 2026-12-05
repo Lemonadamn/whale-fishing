@@ -1,0 +1,50 @@
+{
+  "version": 1,
+  "note": "鱼种稀有度（取代原来的品质系统）：basePrice 基础价；weightRange 重量范围（斤）；affixes 词条数；chooseWeight 同区抽取权重；name 展示名。",
+  "rarities": [
+    {
+      "id": "common",
+      "name": "常见",
+      "basePrice": 10,
+      "weightRange": [
+        0.5,
+        3
+      ],
+      "affixes": 0,
+      "chooseWeight": 4
+    },
+    {
+      "id": "uncommon",
+      "name": "少见",
+      "basePrice": 25,
+      "weightRange": [
+        1,
+        5
+      ],
+      "affixes": 1,
+      "chooseWeight": 2.5
+    },
+    {
+      "id": "rare",
+      "name": "稀有",
+      "basePrice": 70,
+      "weightRange": [
+        2,
+        8
+      ],
+      "affixes": 2,
+      "chooseWeight": 1.2
+    },
+    {
+      "id": "legendary",
+      "name": "传说",
+      "basePrice": 375,
+      "weightRange": [
+        5,
+        20
+      ],
+      "affixes": 3,
+      "chooseWeight": 0.25
+    }
+  ]
+}
