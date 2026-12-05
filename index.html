@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#04121f">
+<title>鲸鲸钓鱼 · 深海图鉴</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+
+  <!-- 顶部状态 -->
+  <header id="hud">
+    <div class="hud-row">
+      <div class="coin"><span id="coins">0</span><small>₽</small></div>
+      <div class="weather" id="weatherChip">晴</div>
+    </div>
+    <div class="hud-row sub">
+      <div id="rodChip">木竿 20/20</div>
+      <div id="depthChip">浅海 0-50m</div>
+      <div id="nightChip" class="hide">夜钓</div>
+    </div>
+  </header>
+
+  <!-- 场景 -->
+  <main id="scene">
+    <canvas id="sea"></canvas>
+    <div id="bobber" class="bobber"><i></i></div>
+    <div id="ripple" class="ripple"></div>
+    <div id="biteFlash" class="bite-flash"></div>
+
+    <div id="castHint" class="cast-hint">
+      <div class="hint-main">点一下收线区抛竿</div>
+      <div class="hint-sub">咬钩瞬间再点一次收杆</div>
+    </div>
+
+    <div id="reelZone">
+      <button id="reelBtn" class="reel-btn">
+        <span class="reel-icon">🎣</span>
+        <span class="reel-text">抛竿</span>
+      </button>
+    </div>
+  </main>
+
+  <!-- 底部页签 -->
+  <nav id="tabs">
+    <button class="tab active" data-tab="fish">钓鱼</button>
+    <button class="tab" data-tab="codex">图鉴</button>
+    <button class="tab" data-tab="shop">商店</button>
+    <button class="tab" data-tab="bag">仓库</button>
+  </nav>
+
+  <!-- 面板 -->
+  <section id="panel" class="panel">
+    <div class="panel-head">
+      <h2 id="panelTitle">钓鱼</h2>
+      <button id="panelClose" class="panel-close">收起</button>
+    </div>
+    <div id="panelBody" class="panel-body"></div>
+  </section>
+
+</div>
+
+<!-- 鱼卡 -->
+<div id="cardModal" class="modal">
+  <div class="catch-card" id="catchCard">
+    <div class="card-glow"></div>
+    <div class="card-top">
+      <span class="rarity-tag" id="cardRarity">常见</span>
+      <span class="card-zone" id="cardZone">浅海</span>
+    </div>
+    <div class="card-name" id="cardName">沙丁鱼</div>
+    <div class="card-weight"><span id="cardWeight">0.0</span><small>斤</small></div>
+    <div class="card-affixes" id="cardAffixes"></div>
+    <div class="card-price"><span id="cardPrice">0</span><small>₽</small></div>
+    <div class="card-codex" id="cardCodex"></div>
+    <button class="card-ok" id="cardOk">收下</button>
+  </div>
+</div>
+
+<!-- BOSS 战 -->
+<div id="bossModal" class="modal">
+  <div class="boss-card">
+    <div class="boss-title" id="bossName">大王鱿鱼</div>
+    <div class="boss-hp"><div class="hp-fill" id="bossHpFill"></div><span id="bossHpText">160 / 160</span></div>
+    <div class="boss-state" id="bossState"></div>
+    <div class="boss-log" id="bossLog"></div>
+    <div class="boss-actions" id="bossActions">
+      <button data-act="拉">拉<small>×1.5 伤害</small></button>
+      <button data-act="稳">稳<small>×1.0 减轻反击</small></button>
+      <button data-act="放">放<small>×0.5 蓄力</small></button>
+      <button data-act="跑">跑<small>脱身</small></button>
+    </div>
+  </div>
+</div>
+
+<!-- 通用弹窗（宝箱/赌场/提示） -->
+<div id="dialog" class="modal">
+  <div class="dialog-card">
+    <div class="dialog-title" id="dialogTitle">宝箱</div>
+    <div class="dialog-body" id="dialogBody"></div>
+    <div class="dialog-actions" id="dialogActions"></div>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
