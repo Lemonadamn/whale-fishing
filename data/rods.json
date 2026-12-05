@@ -1,0 +1,144 @@
+{
+  "version": 2,
+  "note": "鱼竿=深度钥匙（只能买不能卖）。耐久 20/30/40/50/60；dangerAt=拉断线（低于它每杆 45% 被拉断）。",
+  "rods": [
+    {
+      "id": "wood",
+      "name": "木竿",
+      "zone": "shallow",
+      "depth": "0-50m",
+      "durability": 20,
+      "repairPerPoint": 5,
+      "price": 200,
+      "unlock": {
+        "type": "initial"
+      },
+      "dropChance": 0.01,
+      "dropZones": [
+        "shallow",
+        "mid",
+        "deep",
+        "abyss",
+        "ancient"
+      ],
+      "dangerAt": 7
+    },
+    {
+      "id": "wood3",
+      "name": "3星木杆",
+      "zone": "shallow",
+      "depth": "0-50m",
+      "durability": 60,
+      "repairPerPoint": 7,
+      "price": 0,
+      "unlock": {
+        "type": "craft"
+      },
+      "dangerAt": 15
+    },
+    {
+      "id": "iron",
+      "name": "铁竿",
+      "zone": "mid",
+      "depth": "50-120m",
+      "durability": 30,
+      "repairPerPoint": 15,
+      "price": 700,
+      "unlock": {
+        "type": "codex",
+        "zone": "shallow",
+        "need": 4
+      },
+      "dropChance": 0.0075,
+      "dropZones": [
+        "shallow",
+        "mid",
+        "deep",
+        "abyss",
+        "ancient"
+      ],
+      "dangerAt": 10
+    },
+    {
+      "id": "gold",
+      "name": "金竿",
+      "zone": "deep",
+      "depth": "120-250m",
+      "durability": 40,
+      "repairPerPoint": 28,
+      "price": 3800,
+      "unlock": {
+        "type": "codex",
+        "zone": "mid",
+        "need": 4
+      },
+      "dropChance": 0.005,
+      "dropZones": [
+        "shallow",
+        "mid",
+        "deep",
+        "abyss",
+        "ancient"
+      ],
+      "dangerAt": 13
+    },
+    {
+      "id": "diamond",
+      "name": "钻石竿",
+      "zone": "abyss",
+      "depth": "250-400m",
+      "durability": 50,
+      "repairPerPoint": 80,
+      "price": 32000,
+      "unlock": {
+        "type": "codex",
+        "zone": "deep",
+        "need": 5
+      },
+      "dropChance": 0.00175,
+      "dropZones": [
+        "shallow",
+        "mid",
+        "deep",
+        "abyss",
+        "ancient"
+      ],
+      "dangerAt": 16
+    },
+    {
+      "id": "obsidian",
+      "name": "黑曜石竿",
+      "zone": "glacier",
+      "depth": "400-550m",
+      "durability": 60,
+      "repairPerPoint": 250,
+      "price": 64000,
+      "unlock": {
+        "type": "boss",
+        "need": 3
+      },
+      "dropChance": 0.00075,
+      "dropZones": [
+        "shallow",
+        "mid",
+        "deep",
+        "abyss",
+        "ancient"
+      ],
+      "dangerAt": 20
+    },
+    {
+      "id": "netherite",
+      "name": "下界合金竿",
+      "zone": "ancient",
+      "depth": "550m+",
+      "durability": 70,
+      "repairPerPoint": 500,
+      "price": 0,
+      "unlock": {
+        "type": "craft"
+      },
+      "dangerAt": 20
+    }
+  ]
+}
