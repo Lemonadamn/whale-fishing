@@ -1,0 +1,89 @@
+[
+  {
+    "id": "sunny",
+    "name": "晴",
+    "kind": "buff",
+    "short": "售价 +5%",
+    "priceMult": 1.05
+  },
+  {
+    "id": "cloudy",
+    "name": "多云",
+    "kind": "debuff",
+    "short": "稀有度 -10%",
+    "rareMult": 0.9
+  },
+  {
+    "id": "rain",
+    "name": "雨",
+    "kind": "buff",
+    "short": "稀有/传说 ×1.1",
+    "rareMult": 1.1
+  },
+  {
+    "id": "fog",
+    "name": "雾",
+    "kind": "buff",
+    "short": "词条 +1",
+    "affixBonus": 1
+  },
+  {
+    "id": "aurora",
+    "name": "极光",
+    "kind": "buff",
+    "short": "稀有×1.15 · 传说×1.5",
+    "rareMult": 1.15,
+    "legendaryMult": 1.5
+  },
+  {
+    "id": "storm",
+    "name": "雷暴",
+    "kind": "extreme",
+    "short": "稀有 ×1.25 · 逃 +20%",
+    "rareMult": 1.25,
+    "escapeMult": 1.2
+  },
+  {
+    "id": "heatwave",
+    "name": "热浪",
+    "kind": "debuff",
+    "short": "售价 -10%",
+    "priceMult": 0.9
+  },
+  {
+    "id": "cold",
+    "name": "寒潮",
+    "kind": "debuff",
+    "short": "词条 -1",
+    "affixBonus": -1
+  },
+  {
+    "id": "redtide",
+    "name": "赤潮",
+    "kind": "debuff",
+    "short": "稀有度 -20%",
+    "rareMult": 0.8
+  },
+  {
+    "id": "acidrain",
+    "name": "酸雨",
+    "kind": "debuff",
+    "short": "重量-55% · 耐久-1",
+    "weightMult": 0.45,
+    "durabilityExtra": 1
+  },
+  {
+    "id": "tsunami",
+    "name": "海啸",
+    "kind": "extreme",
+    "short": "鱼获 ×2",
+    "fishMult": 2
+  },
+  {
+    "id": "hotspring",
+    "name": "海底热泉",
+    "kind": "buff",
+    "short": "冰川 65% 出远古鱼",
+    "hotspring": true
+  }
+]
