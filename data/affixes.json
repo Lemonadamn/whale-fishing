@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "note": "词条：前缀影响数值（重量/价格/幸运），后缀影响玩法（额外图鉴点/额外卢布）。weight 为同池抽取权重。",
+  "prefixes": [
+    {
+      "id": "giant",
+      "name": "巨物",
+      "weight": 30,
+      "weightMult": 1.35
+    },
+    {
+      "id": "rusty",
+      "name": "生锈",
+      "weight": 25,
+      "priceMult": 0.8
+    },
+    {
+      "id": "greedy",
+      "name": "贪吃",
+      "weight": 20,
+      "priceMult": 1.15
+    },
+    {
+      "id": "moonlit",
+      "name": "月光",
+      "weight": 15,
+      "nightPriceMult": 1.4
+    },
+    {
+      "id": "cursed",
+      "name": "被诅咒",
+      "weight": 10,
+      "priceMult": 1.4
+    }
+  ],
+  "suffixes": [
+    {
+      "id": "glow",
+      "name": "发光",
+      "weight": 30,
+      "codexBonus": 1
+    },
+    {
+      "id": "whale",
+      "name": "鲸语",
+      "weight": 20,
+      "codexMult": 2
+    },
+    {
+      "id": "brittle",
+      "name": "脆骨",
+      "weight": 20,
+      "priceMult": 1.4
+    },
+    {
+      "id": "twin",
+      "name": "双生",
+      "weight": 10,
+      "extraCoins": 50
+    },
+    {
+      "id": "star",
+      "name": "星辉",
+      "weight": 10,
+      "extraCoins": 30
+    }
+  ]
+}
